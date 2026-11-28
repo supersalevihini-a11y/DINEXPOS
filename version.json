@@ -1,7 +1,7 @@
 {
-  "version": "40",
+  "version": "41",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "39b6d7c40ec3c88f4df65aa87251b4e2ffdb025cbe7d2f2a2ee4ca5d25b62bd1",
-  "notes": "DINEX logo on the customer display",
+  "sha256": "3fcee32e37d6f79c5e33b1ccc74753c05be67845aa45aebc46e14a8bc8f4b575",
+  "notes": "Billing side panel credit block made smaller so it fits when not full screen",
   "released": "2026-11-28"
 }
