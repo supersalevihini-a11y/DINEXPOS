@@ -1,7 +1,7 @@
 {
-  "version": "41",
+  "version": "43",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "3fcee32e37d6f79c5e33b1ccc74753c05be67845aa45aebc46e14a8bc8f4b575",
-  "notes": "Billing side panel credit block made smaller so it fits when not full screen",
-  "released": "2026-11-28"
+  "sha256": "a795abdda55fcef5595b09e15b764e1a7fd8ab314c98a9b9991184f2a1b7c7a2",
+  "notes": "Stock report fits the screen (no sideways scroll); logo removed from the Powered by block",
+  "released": "2026-11-29"
 }
