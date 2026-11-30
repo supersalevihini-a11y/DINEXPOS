@@ -1,7 +1,7 @@
 {
-  "version": "43",
+  "version": "44",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "a795abdda55fcef5595b09e15b764e1a7fd8ab314c98a9b9991184f2a1b7c7a2",
-  "notes": "Stock report fits the screen (no sideways scroll); logo removed from the Powered by block",
-  "released": "2026-11-29"
+  "sha256": "aa42696d9f0b76a3b0a354d887d0afa65192f5511142a0b1605563a67151bfad",
+  "notes": "Billing side panel shows everything (date + flowing welcome line) in normal window too",
+  "released": "2026-11-30"
 }
