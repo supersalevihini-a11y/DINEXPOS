@@ -1,7 +1,7 @@
 {
-  "version": "44",
+  "version": "46",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "aa42696d9f0b76a3b0a354d887d0afa65192f5511142a0b1605563a67151bfad",
-  "notes": "Billing side panel shows everything (date + flowing welcome line) in normal window too",
-  "released": "2026-11-30"
+  "sha256": "56e419edc7665d59d7f0d6e9c57dd95c32a2a57fe4335ebe4bf7953c5c4898cb",
+  "notes": "v46: Day close now ends the business day (bills after close count for next day); cash flow, expense budget, customer last price, new credit design",
+  "released": "2026-12-01"
 }
