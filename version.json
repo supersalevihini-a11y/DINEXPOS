@@ -1,7 +1,7 @@
 {
-  "version": "63",
+  "version": "65",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "c28abed678d8827e6fcd1a931409a4f7102d70cfaa8efedb471c0b85a52d3254",
-  "notes": "v63: small orange update pill, hidden while searching",
+  "sha256": "40146d55a6ebd437afa3f98cd3a4c9f1ca1880a39423af05d564ec4ca57825e7",
+  "notes": "v65: Products page much faster (shows 100 rows, Show more), Back Office faster",
   "released": "2026-12-03"
 }
