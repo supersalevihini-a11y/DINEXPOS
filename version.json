@@ -1,7 +1,7 @@
 {
-  "version": "54",
+  "version": "55",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "c4759cb96c12b3bae4d7df3aa0d46518df59d0b607630de8207705d4f66ffe42",
-  "notes": "v54: small orange update pill, bigger Categories window",
+  "sha256": "87c01e39adda67b820d67a39d5119c331ec24d95f71f8f58cd1376c3c4a98749",
+  "notes": "v55: test update",
   "released": "2026-12-03"
 }
