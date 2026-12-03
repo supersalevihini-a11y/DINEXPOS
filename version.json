@@ -1,7 +1,7 @@
 {
-  "version": "62",
+  "version": "63",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "cb953a2bedaf2ba8b8f71059eafebee0e50d6c433788442d707298ba19daec40",
-  "notes": "v62: Products search box fixed (Clear filters button), customer display kept working after updates",
+  "sha256": "c28abed678d8827e6fcd1a931409a4f7102d70cfaa8efedb471c0b85a52d3254",
+  "notes": "v63: small orange update pill, hidden while searching",
   "released": "2026-12-03"
 }
