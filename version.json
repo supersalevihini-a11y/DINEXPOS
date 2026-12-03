@@ -1,7 +1,7 @@
 {
-  "version": "55",
+  "version": "56",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "87c01e39adda67b820d67a39d5119c331ec24d95f71f8f58cd1376c3c4a98749",
-  "notes": "v55: test update",
+  "sha256": "a9ecc79492470c0366ccbe8d735b01da3077c6da3b92f19a61bbdbb315d5eccd",
+  "notes": "v56: glass/pack items - loose pieces charged pack price / pieces (6 pcs = 1,750 -> 4 pcs = 1,166.67)",
   "released": "2026-12-03"
 }
