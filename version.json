@@ -1,7 +1,7 @@
 {
-  "version": "65",
+  "version": "66",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "40146d55a6ebd437afa3f98cd3a4c9f1ca1880a39423af05d564ec4ca57825e7",
-  "notes": "v65: Products page much faster (shows 100 rows, Show more), Back Office faster",
+  "sha256": "55e921d310cbc94747c75914528f2b041cc2f9bbdb2b643abae74f7194b248e3",
+  "notes": "v66: after Edit > Save the Products list stays at the same place",
   "released": "2026-12-03"
 }
