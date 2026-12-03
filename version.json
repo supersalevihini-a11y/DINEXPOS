@@ -1,7 +1,7 @@
 {
-  "version": "58",
+  "version": "59",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "d49ada6a5d7c69ed8c55b7e2a7d6f5ee6004b959236c926b567feb6865c0639c",
-  "notes": "v58: login screen background (soft moving glow + grid)",
+  "sha256": "06047f3c9cd387a550be049468fa05c8946f670bb9da8a73d3666fff6cfb64ea",
+  "notes": "v59: Short code list (Products > Short codes) - search + print",
   "released": "2026-12-03"
 }
