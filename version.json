@@ -1,7 +1,7 @@
 {
-  "version": "46",
+  "version": "52",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "56e419edc7665d59d7f0d6e9c57dd95c32a2a57fe4335ebe4bf7953c5c4898cb",
-  "notes": "v46: Day close now ends the business day (bills after close count for next day); cash flow, expense budget, customer last price, new credit design",
-  "released": "2026-12-01"
+  "sha256": "354eab4e6d0485b7004bb6359d88ad30dddb6190b73f8e487168eb99785aefae",
+  "notes": "v52: box/pcs selling fixed - pack price like 1750 for 6 pcs allowed, stock shows boxes + pcs",
+  "released": "2026-12-03"
 }
