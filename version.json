@@ -1,7 +1,7 @@
 {
   "version": "52",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "70946c264ee7d092d7afe64a07a5536e26efb4bc5face3afc617410657c394cb",
-  "notes": "v52: box/pcs selling fixed - pack price like 1750 for 6 pcs allowed, stock shows boxes + pcs",
+  "sha256": "e83beb6999737e216a4c68862c60acea24c6680c0c965c3cff5519b3bf8f8179",
+  "notes": "v52: box/pcs selling fixed - pack price like 1750 for 6 pcs allowed, stock shows boxes + pcs. Update installer fixed.",
   "released": "2026-12-03"
 }
