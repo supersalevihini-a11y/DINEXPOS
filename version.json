@@ -1,7 +1,7 @@
 {
-  "version": "61",
+  "version": "62",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "e72e275c5a35275d647ace3db0dbc70d4124cca1ae77d6e47fe98355dc1cf133",
-  "notes": "v61: option - open the app without asking login (Back Office > Users)",
+  "sha256": "cb953a2bedaf2ba8b8f71059eafebee0e50d6c433788442d707298ba19daec40",
+  "notes": "v62: Products search box fixed (Clear filters button), customer display kept working after updates",
   "released": "2026-12-03"
 }
