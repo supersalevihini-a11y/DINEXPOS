@@ -1,7 +1,7 @@
 {
-  "version": "64",
+  "version": "67",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "8a7a7d4ff4eda162b92bbab7920d27e1edc5383e86bdad412ed7dbb6787effae",
-  "notes": "v64: 17 more design fonts for the shop name; script fonts show in Title Case",
+  "sha256": "144f4b5a8dd0ac876f8c5ec129ff8ab9aac3a706c587a8bf7b91a5a8ae354542",
+  "notes": "v67: design fonts (26) for shop name + 2nd line, update notification banner, login screen, short code list",
   "released": "2026-12-04"
 }
