@@ -1,7 +1,7 @@
 {
-  "version": "67",
+  "version": "68",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "144f4b5a8dd0ac876f8c5ec129ff8ab9aac3a706c587a8bf7b91a5a8ae354542",
-  "notes": "v67: design fonts (26) for shop name + 2nd line, update notification banner, login screen, short code list",
+  "sha256": "bed78d709c3fa7b1cfa2e2c0536e1ba94d300b4b7bf6ea138a8279b3e7fb429e",
+  "notes": "v68: item photo search opens in your browser (Chrome/Edge) so you can Copy image / Save image, then Ctrl+V in the POS",
   "released": "2026-12-04"
 }
