@@ -1,7 +1,7 @@
 {
-  "version": "69",
+  "version": "70",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "2d6ade0992ec1a936984a1c569a20e61e7581a8605a4d24bf3930e8c55229828",
-  "notes": "v69: Products search box full width + Clear filters button",
+  "sha256": "897c467d075e56b384cee6f4905b986bccede4665a6861009acc5a059ba9d96c",
+  "notes": "v70: Stock report - bigger window, totals on one line (Total qty no longer wraps), total row stays visible",
   "released": "2026-12-04"
 }
