@@ -1,7 +1,7 @@
 {
-  "version": "68",
+  "version": "69",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "bed78d709c3fa7b1cfa2e2c0536e1ba94d300b4b7bf6ea138a8279b3e7fb429e",
-  "notes": "v68: item photo search opens in your browser (Chrome/Edge) so you can Copy image / Save image, then Ctrl+V in the POS",
+  "sha256": "2d6ade0992ec1a936984a1c569a20e61e7581a8605a4d24bf3930e8c55229828",
+  "notes": "v69: Products search box full width + Clear filters button",
   "released": "2026-12-04"
 }
