@@ -1,7 +1,7 @@
 {
-  "version": "66",
+  "version": "64",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "55e921d310cbc94747c75914528f2b041cc2f9bbdb2b643abae74f7194b248e3",
-  "notes": "v66: after Edit > Save the Products list stays at the same place",
-  "released": "2026-12-03"
+  "sha256": "8a7a7d4ff4eda162b92bbab7920d27e1edc5383e86bdad412ed7dbb6787effae",
+  "notes": "v64: 17 more design fonts for the shop name; script fonts show in Title Case",
+  "released": "2026-12-04"
 }
