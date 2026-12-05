@@ -1,7 +1,7 @@
 {
-  "version": "70",
+  "version": "73",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "897c467d075e56b384cee6f4905b986bccede4665a6861009acc5a059ba9d96c",
-  "notes": "v70: Stock report - bigger window, totals on one line (Total qty no longer wraps), total row stays visible",
-  "released": "2026-12-04"
+  "sha256": "5b12761f8d7869253a6df3fb97e54d5ab80b0613dce48a1de0d1c80c9230bdf3",
+  "notes": "v73: DINEX logo placed inside the Powered by Dinusha P. Sanjeewa card",
+  "released": "2026-12-05"
 }
