@@ -1,7 +1,7 @@
 {
-  "version": "80",
+  "version": "82",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "007f63ec4b0389c865c40df5291e32552d6d9cf4ba55d8111c8f573f578009d1",
-  "notes": "v80: Back Office tabs back to the original font size, bright colours kept",
+  "sha256": "8939fb6630fda3e769a9ab211c532078e923e9296e1e06867dd95bd4b0dffc18",
+  "notes": "v82: removed example texts (Kilinochchi branch, Sugar sample)",
   "released": "2026-12-05"
 }
