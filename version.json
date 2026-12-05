@@ -1,7 +1,7 @@
 {
-  "version": "82",
+  "version": "83",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "8939fb6630fda3e769a9ab211c532078e923e9296e1e06867dd95bd4b0dffc18",
-  "notes": "v82: removed example texts (Kilinochchi branch, Sugar sample)",
+  "sha256": "47aa008f0fe77a6bc603ee48d551d51eacf4dc7384112093e4476afb8c3c0b84",
+  "notes": "v83: Back Office - shortcut strip (Quick add, Customer...) hidden, tabs a bit smaller",
   "released": "2026-12-05"
 }
