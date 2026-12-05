@@ -1,7 +1,7 @@
 {
-  "version": "75",
+  "version": "77",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "763ef25d47948e80691fffbdff8551045c081ccc8bb96ca46e205d8bbac927fe",
-  "notes": "v75: billing screen item photo fills the whole box",
+  "sha256": "07b3ac72786e9096f1eadb9cd4ebd3ff1b8df0854d6a3ed3372e3b0b5bc461bb",
+  "notes": "v77: Branch Transfer - send stock to another branch, invoice with total qty, cost price, total amount",
   "released": "2026-12-05"
 }
