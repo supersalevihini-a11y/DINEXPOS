@@ -1,7 +1,7 @@
 {
-  "version": "78",
+  "version": "80",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "3df24c284759021559e9280e4b9f6bedf010b77d4a9e61080b96a03ebb8ede03",
-  "notes": "v78: Back Office tabs in bright colours; password asked again after the app is closed or updated; v77 Branch Transfer",
+  "sha256": "007f63ec4b0389c865c40df5291e32552d6d9cf4ba55d8111c8f573f578009d1",
+  "notes": "v80: Back Office tabs back to the original font size, bright colours kept",
   "released": "2026-12-05"
 }
