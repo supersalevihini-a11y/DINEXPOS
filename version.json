@@ -1,7 +1,7 @@
 {
-  "version": "83",
+  "version": "84",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "47aa008f0fe77a6bc603ee48d551d51eacf4dc7384112093e4476afb8c3c0b84",
-  "notes": "v83: Back Office - shortcut strip (Quick add, Customer...) hidden, tabs a bit smaller",
+  "sha256": "233d080e960f7c270b1d67f98dc1e753ad444214d545690f760a9470112d0817",
+  "notes": "v84: Colour/size picker - choose with arrow keys, numbers 1-9 and Enter",
   "released": "2026-12-05"
 }
