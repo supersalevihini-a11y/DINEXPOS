@@ -1,7 +1,7 @@
 {
-  "version": "77",
+  "version": "78",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "07b3ac72786e9096f1eadb9cd4ebd3ff1b8df0854d6a3ed3372e3b0b5bc461bb",
-  "notes": "v77: Branch Transfer - send stock to another branch, invoice with total qty, cost price, total amount",
+  "sha256": "3df24c284759021559e9280e4b9f6bedf010b77d4a9e61080b96a03ebb8ede03",
+  "notes": "v78: Back Office tabs in bright colours; password asked again after the app is closed or updated; v77 Branch Transfer",
   "released": "2026-12-05"
 }
