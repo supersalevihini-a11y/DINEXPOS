@@ -1,7 +1,7 @@
 {
-  "version": "73",
+  "version": "75",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "5b12761f8d7869253a6df3fb97e54d5ab80b0613dce48a1de0d1c80c9230bdf3",
-  "notes": "v73: DINEX logo placed inside the Powered by Dinusha P. Sanjeewa card",
+  "sha256": "763ef25d47948e80691fffbdff8551045c081ccc8bb96ca46e205d8bbac927fe",
+  "notes": "v75: billing screen item photo fills the whole box",
   "released": "2026-12-05"
 }
