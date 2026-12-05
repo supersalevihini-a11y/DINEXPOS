@@ -1,7 +1,7 @@
 {
-  "version": "84",
+  "version": "86",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "233d080e960f7c270b1d67f98dc1e753ad444214d545690f760a9470112d0817",
-  "notes": "v84: Colour/size picker - choose with arrow keys, numbers 1-9 and Enter",
+  "sha256": "36fce84b003312537ca5e1971cf07d9c4a892afefc2e34042e61c51ae8c0bcd3",
+  "notes": "v86: Trial window - ask for a key on WhatsApp",
   "released": "2026-12-05"
 }
