@@ -1,7 +1,7 @@
 {
-  "version": "90",
+  "version": "91",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "66c1b80a4621320cb0cca21a42a9453a79fb04e54d9bb9b7d4bcf307af7b0516",
-  "notes": "v90: Items with sizes - main item no longer holds a second copy of the stock",
+  "sha256": "8c1f91249557d00ec6c73d6f2a40a9cab2eeb2ae6a32192c21ba05a39314eac5",
+  "notes": "v91: Back Office tabs smaller",
   "released": "2026-12-06"
 }
