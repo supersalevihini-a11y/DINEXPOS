@@ -1,7 +1,7 @@
 {
-  "version": "93",
+  "version": "94",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "99c2c56e9a11e34976a882d4d6c457de61bb878b8acd6d89206a096787d204df",
-  "notes": "v93: Top bar - title and date stay on one line, buttons smaller",
+  "sha256": "676bdf88eea9d168e9b736464806e3ed345cbbd9f099e39e7bec0d6ebdeb978b",
+  "notes": "v94: Customer display shows the photo of the last scanned item",
   "released": "2026-12-06"
 }
