@@ -1,7 +1,7 @@
 {
-  "version": "87",
+  "version": "89",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "cbcc7e47943b5482b85e8ca996c95e3b62af4735710d0448c4b7c9d9ce9067ff",
-  "notes": "v87: Login screen - DINEX lion and horse logo on the full page, login inside it",
+  "sha256": "142ead40d5bf2b84c737d596bdd7b46d868a4642b6cd25e5e2882649b50bc288",
+  "notes": "v89: Update notice is a small card at the bottom right",
   "released": "2026-12-06"
 }
