@@ -1,7 +1,7 @@
 {
-  "version": "91",
+  "version": "92",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "8c1f91249557d00ec6c73d6f2a40a9cab2eeb2ae6a32192c21ba05a39314eac5",
-  "notes": "v91: Back Office tabs smaller",
+  "sha256": "2994ae74cf43bc0c5d327014ba527e8ba109b1fb8058d46baed3d2ce9188e005",
+  "notes": "v92: Colourful top bar and Products toolbar buttons with icons",
   "released": "2026-12-06"
 }
