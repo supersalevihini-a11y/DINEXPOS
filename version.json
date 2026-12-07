@@ -1,7 +1,7 @@
 {
-  "version": "96",
+  "version": "97",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "3e18d756007b45eea71ed676a49758318964c9e0c8499c32b5e98bad2a561bf8",
-  "notes": "v96: Customer display page now comes with the update (photo of the last item)",
-  "released": "2026-12-06"
+  "sha256": "bcf5b62a65d828d2bdc7fa73a59cd160be37f27be117e55ea06e5924cc891b01",
+  "notes": "v97: Categories - colour and icon for each category, category list on the left, coloured sub categories",
+  "released": "2026-12-07"
 }
