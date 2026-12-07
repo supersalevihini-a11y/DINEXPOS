@@ -1,7 +1,7 @@
 {
-  "version": "98",
+  "version": "99",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "82a34ab6b16bb44604fbc234a8bc3f5a41dd284c8cfcd81fad7a78c1069ced3b",
-  "notes": "v98: Categories compact, normal icons",
+  "sha256": "ff4bf2b1acdbd258aa0f5717fdee22798ede28469565d9de813524406fef12ef",
+  "notes": "v99: Categories icons removed",
   "released": "2026-12-07"
 }
