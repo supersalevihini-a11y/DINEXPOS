@@ -1,7 +1,7 @@
 {
-  "version": "102",
+  "version": "104",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "ccb6b344fafe79cb5882e5e082d54abb0db05c94733cb270466933bd52b9ed67",
-  "notes": "v102: POS fits screen, Alt+E exchange",
-  "released": "2026-12-07"
+  "sha256": "18e07cc091c2f3750fabc9cb820ffe547ed7e5d3476d5a13f268f9556d0547ce",
+  "notes": "v104: faster typing / search",
+  "released": "2026-12-08"
 }
