@@ -1,7 +1,7 @@
 {
-  "version": "110",
+  "version": "111",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "b55001874bc2b573675361894d13cb01841fb11bd62c2d7eeaf5cc810527f72e",
-  "notes": "v110: day close profit includes added expenses",
+  "sha256": "788e4e169fd5f6e5ddf5bb54087276bc4e4050c0c83de11d6c9c0f23dfb05a70",
+  "notes": "v111: day close 3 columns, Enter moves",
   "released": "2026-12-10"
 }
