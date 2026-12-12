@@ -1,7 +1,7 @@
 {
-  "version": "113",
+  "version": "115",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "7ff82627efd5242a303efb9ff8cc9b2bbc9249e3e935b4950032927a7bf0e385",
-  "notes": "v113: WhatsApp picture = printed receipt",
-  "released": "2026-12-11"
+  "sha256": "cf3f8a418059bdeb7d5d53204c7b03fc6ad763fffb9681e67df7f5723730772e",
+  "notes": "Products list keeps its place after Save",
+  "released": "2026-12-12"
 }
