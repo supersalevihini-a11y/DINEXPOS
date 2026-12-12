@@ -1,7 +1,7 @@
 {
-  "version": "115",
+  "version": "116",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "cf3f8a418059bdeb7d5d53204c7b03fc6ad763fffb9681e67df7f5723730772e",
-  "notes": "Products list keeps its place after Save",
+  "sha256": "e181f8eb3389dd10555d1c8126840dfedae532a65a4db408c9def736aa345eef",
+  "notes": "Cheques tab back to earlier layout",
   "released": "2026-12-12"
 }
