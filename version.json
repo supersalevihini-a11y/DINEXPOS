@@ -1,7 +1,7 @@
 {
-  "version": "122",
+  "version": "124",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "8cf87b38ff57f1210f7c8d6a76aa6659685a21e34baeff92685d76e640d4123f",
-  "notes": "No auto full screen; Back Office list fits under top bar",
+  "sha256": "45422d4af82a94db2f9c02d153a91439c3dec9b5e862f023ef18eedbc7a913f3",
+  "notes": "AI Analyst: example buttons removed",
   "released": "2026-12-13"
 }
