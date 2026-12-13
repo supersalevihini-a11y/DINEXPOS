@@ -1,7 +1,7 @@
 {
-  "version": "124",
+  "version": "126",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "45422d4af82a94db2f9c02d153a91439c3dec9b5e862f023ef18eedbc7a913f3",
-  "notes": "AI Analyst: example buttons removed",
+  "sha256": "50a1bbf8772efad807994aa50ad00b31b42dc95b2c045a47033249511acade51",
+  "notes": "AI Analyst free Gemini option; bulk price '3 for 70'",
   "released": "2026-12-13"
 }
