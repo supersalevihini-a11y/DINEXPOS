@@ -1,7 +1,7 @@
 {
-  "version": "128",
+  "version": "130",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "212d53dfca94b6e75e33ef4f61f500df6e6de392c989edc30f27ef499ff0b098",
-  "notes": "Back Office tile home page",
+  "sha256": "5b468d5fdf2dd9449edb5bf656bba37d44cd16d6853e40740c2ae92f87a0d58b",
+  "notes": "Back Office live numbers + Ctrl+K",
   "released": "2026-12-14"
 }
