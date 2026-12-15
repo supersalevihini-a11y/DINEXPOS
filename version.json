@@ -1,7 +1,7 @@
 {
-  "version": "142",
+  "version": "144",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "a05724f33cc5fb8cacc84226ebeac1e6a60722aeb0e89242a6ec52d1b60a701c",
-  "notes": "Interface size setting works again",
+  "sha256": "b2c210d254660aef4770126187d2676df3cb3ddb63620c93e8797531bf527af9",
+  "notes": "Pages shrink to fit, smaller ribbon",
   "released": "2026-12-15"
 }
