@@ -1,7 +1,7 @@
 {
-  "version": "149",
+  "version": "128",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "ffc5927b763e6e72d44ac5489d27d2d9f263476b40b6a3ad2d7d272f45a78696",
-  "notes": "Auto tabs, 2 column home, cheques tile",
+  "sha256": "be4696c5aa896b06ec3ea142e75fe4f857b974ad602c70e059537664ec1afd21",
+  "notes": "Back Office is now a card menu grouped by job, with search",
   "released": "2026-12-15"
 }
