@@ -1,7 +1,7 @@
 {
-  "version": "135",
+  "version": "136",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "377e7e3e9ea175aba52934854f50fea11ac899469882a828a6dd2e85175c863e",
-  "notes": "Smaller default font",
+  "sha256": "757d233df0aadb8aa582921601d3037db16f2addf25efbf8511765346623d0e4",
+  "notes": "Fit to screen + ribbon header",
   "released": "2026-12-15"
 }
