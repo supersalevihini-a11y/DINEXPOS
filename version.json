@@ -1,7 +1,7 @@
 {
-  "version": "140",
+  "version": "142",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "e1c02a17ed2e171a32e403ec309ddc6bd8c44fb5b328099246cd879b9e6d9088",
-  "notes": "Normal size on 125/150 percent Windows scaling",
+  "sha256": "a05724f33cc5fb8cacc84226ebeac1e6a60722aeb0e89242a6ec52d1b60a701c",
+  "notes": "Interface size setting works again",
   "released": "2026-12-15"
 }
