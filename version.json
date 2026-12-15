@@ -1,7 +1,7 @@
 {
-  "version": "128",
+  "version": "150",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "be4696c5aa896b06ec3ea142e75fe4f857b974ad602c70e059537664ec1afd21",
-  "notes": "Back Office is now a card menu grouped by job, with search",
+  "sha256": "b53b4ef5eaf8de5d3a64f10a9f3f5a5bfa8058404b480909da333b9916c301a5",
+  "notes": "Back Office light glass cards",
   "released": "2026-12-15"
 }
