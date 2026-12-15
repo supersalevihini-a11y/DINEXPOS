@@ -1,7 +1,7 @@
 {
-  "version": "148",
+  "version": "149",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "788d2a1b21821741da1f13950080bc175d369aebf56e245069d4e73ca8589f4d",
-  "notes": "Two columns, readable font",
+  "sha256": "ffc5927b763e6e72d44ac5489d27d2d9f263476b40b6a3ad2d7d272f45a78696",
+  "notes": "Auto tabs, 2 column home, cheques tile",
   "released": "2026-12-15"
 }
