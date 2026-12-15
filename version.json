@@ -1,7 +1,7 @@
 {
-  "version": "138",
+  "version": "139",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "28af4ad60f403e8daef53ca9b4ca6481a21df52665e1177844745a9d39642af4",
-  "notes": "Tables fit width, no nested scroll",
+  "sha256": "c40777656c29b4ab3eae453ac51f894d4a418c786ee3066c27db998ae9a90011",
+  "notes": "Smaller cheque list and calendar, tile view only",
   "released": "2026-12-15"
 }
