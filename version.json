@@ -1,7 +1,7 @@
 {
-  "version": "150",
+  "version": "151",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "19c9ae92d977e15bc6702af22627542c46587a23756ab1adde43a2c3b06dc58b",
-  "notes": "Dropdown fix (Paid by > Cheque), no WhatsApp helpers tab, Excel-style Stock report",
+  "sha256": "c9ccd867e7c5d6dd259a92597c753965469bb12892e26f4fef395720ca72a30d",
+  "notes": "Z report scroll fix",
   "released": "2026-12-16"
 }
