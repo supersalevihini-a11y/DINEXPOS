@@ -1,7 +1,7 @@
 {
   "version": "150",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "b53b4ef5eaf8de5d3a64f10a9f3f5a5bfa8058404b480909da333b9916c301a5",
-  "notes": "Back Office light glass cards",
-  "released": "2026-12-15"
+  "sha256": "19c9ae92d977e15bc6702af22627542c46587a23756ab1adde43a2c3b06dc58b",
+  "notes": "Dropdown fix (Paid by > Cheque), no WhatsApp helpers tab, Excel-style Stock report",
+  "released": "2026-12-16"
 }
