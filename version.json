@@ -1,7 +1,7 @@
 {
-  "version": "153",
+  "version": "117",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "fcb07d5eeb2b9d551b46208cc93bc4897d5455c8a9f5d8352d8ed3d43529febe",
-  "notes": "Dropdown always clickable; Products Excel table",
-  "released": "2026-12-16"
+  "sha256": "aeaca347bad49acc72cb508b27ec898a59f898b50b5449243fa6ad3de5df4f63",
+  "notes": "Reorder: order by supplier (type qty only)",
+  "released": "2026-12-13"
 }
