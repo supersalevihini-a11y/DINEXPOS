@@ -1,7 +1,7 @@
 {
-  "version": "165",
+  "version": "166",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "c638e00ef6c13c136cd1a2c5fa7b418bc8d2640781553323201122c1448b64cd",
-  "notes": "Cheque-only suppliers view",
+  "sha256": "ebea579c49bc707e982567b0a4ef536c7bbf98bf77d30e9582bf017f95d9e108",
+  "notes": "Combo offers",
   "released": "2026-12-17"
 }
