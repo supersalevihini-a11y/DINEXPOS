@@ -1,7 +1,7 @@
 {
-  "version": "157",
+  "version": "158",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "cc5666ca44300c8471ec174ab71d0b03d125497f16d335a6e539823dc2713fa2",
-  "notes": "Back Office Cards style + style switch",
+  "sha256": "250f17212460e319cc033ff12340b592dbda5e0ef1d4703c8253f2c987028d8a",
+  "notes": "Cards fit, no style switch, no helper flash",
   "released": "2026-12-17"
 }
