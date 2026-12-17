@@ -1,7 +1,7 @@
 {
-  "version": "158",
+  "version": "159",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "250f17212460e319cc033ff12340b592dbda5e0ef1d4703c8253f2c987028d8a",
-  "notes": "Cards fit, no style switch, no helper flash",
+  "sha256": "05a68c00c0ea9cc3322156b9f279acc8107383bab30766c4fd3fe7b69abc63d5",
+  "notes": "Lighter page watching",
   "released": "2026-12-17"
 }
