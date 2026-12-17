@@ -1,7 +1,7 @@
 {
-  "version": "160",
+  "version": "162",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "359bf5726b716b0bd6c79a707e10d418b80ed9089aa361b1f1897af8c4102a60",
-  "notes": "Supplier cheque calc, scroll keep, smaller tables",
+  "sha256": "5c3a6f4707999706ac8e827951d5a6851b55fa4a6f2ca580013d1496479cb496",
+  "notes": "Badge not clipped",
   "released": "2026-12-17"
 }
