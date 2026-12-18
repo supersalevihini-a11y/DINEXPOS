@@ -1,7 +1,7 @@
 {
-  "version": "180",
+  "version": "181",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "1c578a0ccf7eb8ac9e80d14613cf1ecdc682e4ca1cba5fa61666a43be8cadd10",
-  "notes": "Back Office galaxy static (no rotation)",
+  "sha256": "056e0ede617a020d5142ca3a2231389810e4c95469812bbcad2c59631c448528",
+  "notes": "Back Office home restored to original tiles",
   "released": "2026-12-18"
 }
