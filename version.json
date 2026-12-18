@@ -1,7 +1,7 @@
 {
-  "version": "179",
+  "version": "180",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "6d16a7239bfd218726acf0600a5d2fda2841acc9a3e67e4d55c40b44dbe0b91f",
-  "notes": "Back Office galaxy: 3D floating icons, side Today panel, faster rotation",
+  "sha256": "1c578a0ccf7eb8ac9e80d14613cf1ecdc682e4ca1cba5fa61666a43be8cadd10",
+  "notes": "Back Office galaxy static (no rotation)",
   "released": "2026-12-18"
 }
