@@ -1,7 +1,7 @@
 {
-  "version": "191",
+  "version": "192",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "5d636be9b4a29488e07bcf914d62f680ac58025466da18d1df0adb59361c292c",
-  "notes": "Sales by supplier date range at top",
+  "sha256": "fcb23a18892fba3f866d332e4f8b5963c235390821161a9f7ef3296f7ad21a2f",
+  "notes": "Alt price no item discount",
   "released": "2026-12-19"
 }
