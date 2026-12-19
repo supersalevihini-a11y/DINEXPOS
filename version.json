@@ -1,7 +1,7 @@
 {
-  "version": "181",
+  "version": "183",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "056e0ede617a020d5142ca3a2231389810e4c95469812bbcad2c59631c448528",
-  "notes": "Back Office home restored to original tiles",
+  "sha256": "fc89e2e780c2d487225206be5e0646823c105ff9d2abb0f722f9e4e16a000725",
+  "notes": "Suppliers forms removed; GRN + New item",
   "released": "2026-12-18"
 }
