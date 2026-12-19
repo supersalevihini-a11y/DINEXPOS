@@ -1,7 +1,7 @@
 {
-  "version": "193",
+  "version": "195",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "ce823195b95a9fe2c3910fe96b8cda1e138110e5487c50d050bff5b02d604991",
-  "notes": "Lady voice, welcome line removed",
+  "sha256": "0fa1f5c0b4fc7735f16d355c9c6a8cf6f1f30d5616c04587538450b07d5adb63",
+  "notes": "Decimal qty for any item and quick item",
   "released": "2026-12-19"
 }
