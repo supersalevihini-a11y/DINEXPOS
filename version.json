@@ -1,7 +1,7 @@
 {
-  "version": "183",
+  "version": "185",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "fc89e2e780c2d487225206be5e0646823c105ff9d2abb0f722f9e4e16a000725",
-  "notes": "Suppliers forms removed; GRN + New item",
-  "released": "2026-12-18"
+  "sha256": "95a74fc69a952f9f0fbcdd0556f897d97e3115e3122ebf026ffa57f2496b803d",
+  "notes": "GRN add box searches all items",
+  "released": "2026-12-19"
 }
