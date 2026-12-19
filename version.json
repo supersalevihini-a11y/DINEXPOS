@@ -1,7 +1,7 @@
 {
-  "version": "188",
+  "version": "190",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "578691195f9ce5ad183ceff06d8fc128f5854610827abadbf327611df1a42087",
-  "notes": "POS menu new icons",
+  "sha256": "32b90567a02495c47eb11cb4ed8b94b538e85d10cee7b2bad72d070389d4cd9f",
+  "notes": "Day sheet sales by supplier",
   "released": "2026-12-19"
 }
