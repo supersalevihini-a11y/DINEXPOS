@@ -1,7 +1,7 @@
 {
-  "version": "196",
+  "version": "199",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "97354495e590566f75cf3602f9a312b85dbe6d07a95dd60a345a666dc25fbb9f",
-  "notes": "GRN cash + cheque split",
+  "sha256": "fa8e386a4f135272dcf5316bdfe3f73984995936a851a26976295892ca2c0295",
+  "notes": "Cheques and Credit page",
   "released": "2026-12-19"
 }
