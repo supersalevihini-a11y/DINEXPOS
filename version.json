@@ -1,7 +1,7 @@
 {
   "version": "210",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "518b1b6bf0ae6b98ad6121a51d1ef01ce59b86a3a29e72338d195d49abc4308f",
-  "notes": "Cheques & Credit single page, tile text fix, app icons",
+  "sha256": "03e709e0dec0d9bfa76da8a294ab166c793ec02e238af620073b37f42ebaccf5",
+  "notes": "Back to v204 look; keeps layaway 80mm print and compact customers table",
   "released": "2026-12-20"
 }
