@@ -1,7 +1,7 @@
 {
-  "version": "210",
+  "version": "211",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "03e709e0dec0d9bfa76da8a294ab166c793ec02e238af620073b37f42ebaccf5",
-  "notes": "Back to v204 look; keeps layaway 80mm print and compact customers table",
+  "sha256": "c38417b7f4cce5a5305ce2a85e7b8b924cea704de6535172b6541c5e42c510b0",
+  "notes": "Same as v210",
   "released": "2026-12-20"
 }
