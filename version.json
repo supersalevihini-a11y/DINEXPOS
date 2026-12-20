@@ -1,7 +1,7 @@
 {
-  "version": "201",
+  "version": "203",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "ec8aa191749e080924c3e6afa6b10b2d965eb7d78844be8cc4d0e6202f703a1d",
-  "notes": "New clean white design: grouped left menu with small icons, simple Menu list, neutral colours",
+  "sha256": "95a3c2b2bb1b297ce71ff4a45b94e5142c3e1aafb1f4692bfb58e89f5ae8b89b",
+  "notes": "Back to the v200 look",
   "released": "2026-12-20"
 }
