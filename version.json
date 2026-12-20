@@ -1,7 +1,7 @@
 {
-  "version": "199",
+  "version": "201",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "fa8e386a4f135272dcf5316bdfe3f73984995936a851a26976295892ca2c0295",
-  "notes": "Cheques and Credit page",
-  "released": "2026-12-19"
+  "sha256": "ec8aa191749e080924c3e6afa6b10b2d965eb7d78844be8cc4d0e6202f703a1d",
+  "notes": "New clean white design: grouped left menu with small icons, simple Menu list, neutral colours",
+  "released": "2026-12-20"
 }
