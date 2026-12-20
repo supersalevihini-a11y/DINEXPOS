@@ -1,7 +1,7 @@
 {
-  "version": "212",
+  "version": "213",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "50994c29a85b29335f11073a29c635f66438aee5ccb124c59660216a5eeb42f5",
-  "notes": "Standard Excel-style table size everywhere",
+  "sha256": "c501f2c7eb440db0b23824448409e72b257d9155978cf93a967f0499f103a3ab",
+  "notes": "Reports graphs smaller, Settings compact, Warranty and Layaway Excel tables",
   "released": "2026-12-20"
 }
