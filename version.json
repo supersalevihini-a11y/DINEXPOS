@@ -1,7 +1,7 @@
 {
-  "version": "205",
+  "version": "207",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "2f8967dd4a3e7135ce29012dcdd377d0ce1c46017679e580bcfda3377c1e5748",
-  "notes": "Layaway slip prints on the 80mm bill printer",
+  "sha256": "e0b3ed413db2df0d0dcdc26f2f03e2bdb3a3c3f1318d5ad1844b4d8443f51ea4",
+  "notes": "Warm paper design for the whole app",
   "released": "2026-12-20"
 }
