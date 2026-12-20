@@ -1,7 +1,7 @@
 {
-  "version": "204",
+  "version": "209",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "aa984c6e89b75d721cb1ae3a47d75aebe26054ae1d619d165f3249ecd0b5a1d1",
-  "notes": "Products page: smaller text, compact filter line, no jump on open",
+  "sha256": "4fa72adb3b0b44bb8aaecf5656be17b24accd3757a677e7f72fde57f3fdf8f22",
+  "notes": "Colourful design only, Back Office fixes, app icons",
   "released": "2026-12-20"
 }
