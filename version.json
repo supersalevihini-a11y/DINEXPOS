@@ -1,7 +1,7 @@
 {
-  "version": "217",
+  "version": "219",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "cd75c5e1bd15da75c7b3260070fcce3e75c2262eea7a2816c8680cc2f8cac143",
-  "notes": "Products/Suppliers open faster",
+  "sha256": "25e210724787a4e63093be7dc0caefea0064cb690b9908e9ab1902d3f87fbb70",
+  "notes": "POS screen back to exactly as before; Favourites on Alt+F",
   "released": "2026-12-21"
 }
