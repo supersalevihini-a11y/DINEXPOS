@@ -1,7 +1,7 @@
 {
-  "version": "222",
+  "version": "224",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "0c997d0a635e47298e7865ced46f98f591e4ac9714ddcd99af903c3b5aaadf0b",
-  "notes": "More speed: customers paging, lazy photos, fewer re-measures",
+  "sha256": "9eef5af17266b12201b946830c5a142b7cbf93e8db79e7fc45a5b5879ed1d490",
+  "notes": "Expire date field; combo offer name on the bill",
   "released": "2026-12-21"
 }
