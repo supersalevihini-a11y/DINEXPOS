@@ -1,7 +1,7 @@
 {
-  "version": "216",
+  "version": "217",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "410ae8a5ee6189f9b2c9759e859001274571238f97a8f18da8e7b2dccb308f6e",
-  "notes": "Products open directly in final Excel layout",
+  "sha256": "cd75c5e1bd15da75c7b3260070fcce3e75c2262eea7a2816c8680cc2f8cac143",
+  "notes": "Products/Suppliers open faster",
   "released": "2026-12-21"
 }
