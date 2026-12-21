@@ -1,7 +1,7 @@
 {
-  "version": "221",
+  "version": "222",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "f95651deeeacbe405ff7873662f2c096ef951098eba6c83e6f7508f0485480f9",
-  "notes": "Fix: Excel tables lost after visiting Back Office home",
+  "sha256": "0c997d0a635e47298e7865ced46f98f591e4ac9714ddcd99af903c3b5aaadf0b",
+  "notes": "More speed: customers paging, lazy photos, fewer re-measures",
   "released": "2026-12-21"
 }
