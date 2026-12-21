@@ -1,7 +1,7 @@
 {
-  "version": "215",
+  "version": "216",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "f24627279ddd0a37c182469684d3ac5b5cd14c0b05b6d5d33f9917f4f3f0cc59",
-  "notes": "Speaker icon removed, cashier message kept",
-  "released": "2026-12-20"
+  "sha256": "410ae8a5ee6189f9b2c9759e859001274571238f97a8f18da8e7b2dccb308f6e",
+  "notes": "Products open directly in final Excel layout",
+  "released": "2026-12-21"
 }
