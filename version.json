@@ -1,7 +1,7 @@
 {
-  "version": "219",
+  "version": "220",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "25e210724787a4e63093be7dc0caefea0064cb690b9908e9ab1902d3f87fbb70",
-  "notes": "POS screen back to exactly as before; Favourites on Alt+F",
+  "sha256": "413eebf03dfea1873c5ee03d19cc2bb922e155ae25fb8e1b64b92dcae48aca92",
+  "notes": "Speed check tool in Settings",
   "released": "2026-12-21"
 }
