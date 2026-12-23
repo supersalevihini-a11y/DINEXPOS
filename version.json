@@ -1,7 +1,7 @@
 {
-  "version": "239",
+  "version": "240",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "ae8dc7e83c4a2fce4951971ca7f7d756ca7a27a38791ac27feb26de19d8adc32",
-  "notes": "Interface size changes all text; GRN new product stock no longer counted twice.",
+  "sha256": "508eb06c979a841d83e5ea263e768698d04bfe33a08aeebaab9070d92bb1ba6b",
+  "notes": "GRN table smaller and tidier; cheque boxes fixed.",
   "released": "2026-12-23"
 }
