@@ -1,7 +1,7 @@
 {
-  "version": "236",
-  "zip": "https://dinushaprabhathsanjeewa-png.github.io/dinexpos/POS-App.zip",
-  "sha256": "e6a0bbc66ffe73333bb19092880f88034ca0589dbb4f4a85d44e2ee11bf9fb21",
-  "notes": "Faster on older computers: POS idle screen uses about half the CPU; list pages re-measure less. Looks the same.",
+  "version": "239",
+  "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
+  "sha256": "ae8dc7e83c4a2fce4951971ca7f7d756ca7a27a38791ac27feb26de19d8adc32",
+  "notes": "Interface size changes all text; GRN new product stock no longer counted twice.",
   "released": "2026-12-23"
 }
