@@ -1,7 +1,7 @@
 {
-  "version": "224",
-  "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "9eef5af17266b12201b946830c5a142b7cbf93e8db79e7fc45a5b5879ed1d490",
-  "notes": "Expire date field; combo offer name on the bill",
-  "released": "2026-12-21"
+  "version": "236",
+  "zip": "https://dinushaprabhathsanjeewa-png.github.io/dinexpos/POS-App.zip",
+  "sha256": "e6a0bbc66ffe73333bb19092880f88034ca0589dbb4f4a85d44e2ee11bf9fb21",
+  "notes": "Faster on older computers: POS idle screen uses about half the CPU; list pages re-measure less. Looks the same.",
+  "released": "2026-12-23"
 }
