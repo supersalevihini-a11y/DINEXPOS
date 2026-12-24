@@ -1,7 +1,7 @@
 {
-  "version": "242",
+  "version": "244",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "386a684337a901ee032182ca48603f1410f9428efafe802396cc4694d9b6e12c",
-  "notes": "New cheque button for returned cheques; decimal quantities (2.5) kept.",
+  "sha256": "fbccf5c991344cb0072463d26760d98694aa75314005c8bee55e29ce535c7b3d",
+  "notes": "Quick item window is bigger and colour-coded.",
   "released": "2026-12-24"
 }
