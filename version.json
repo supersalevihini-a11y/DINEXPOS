@@ -1,7 +1,7 @@
 {
-  "version": "246",
+  "version": "249",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "15e8563a41a64574a5bfecaa066c1ad85a51d4734f0e802584ae2bc9865834b6",
-  "notes": "Barcode sticker price prints with .00 (Rs.300.00).",
+  "sha256": "e6bec69077f706bf87340ac4d565039ae9019d6b82ec2f4098ecff3510a5e76b",
+  "notes": "Fast mode for slow computers (optional).",
   "released": "2026-12-24"
 }
