@@ -1,7 +1,7 @@
 {
-  "version": "240",
+  "version": "242",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "508eb06c979a841d83e5ea263e768698d04bfe33a08aeebaab9070d92bb1ba6b",
-  "notes": "GRN table smaller and tidier; cheque boxes fixed.",
-  "released": "2026-12-23"
+  "sha256": "386a684337a901ee032182ca48603f1410f9428efafe802396cc4694d9b6e12c",
+  "notes": "New cheque button for returned cheques; decimal quantities (2.5) kept.",
+  "released": "2026-12-24"
 }
