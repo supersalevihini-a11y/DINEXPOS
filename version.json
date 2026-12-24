@@ -1,7 +1,7 @@
 {
-  "version": "249",
+  "version": "250",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "e6bec69077f706bf87340ac4d565039ae9019d6b82ec2f4098ecff3510a5e76b",
-  "notes": "Fast mode for slow computers (optional).",
+  "sha256": "755f133905bae343cfaec4d5305c0b1034b49f3d97b4500b3ee39b748bf74766",
+  "notes": "Product window as a compact table.",
   "released": "2026-12-24"
 }
