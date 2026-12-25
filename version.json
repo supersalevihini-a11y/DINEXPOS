@@ -1,7 +1,7 @@
 {
-  "version": "253",
+  "version": "254",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "1f3eb4e909bc766a89ef5695f140ce2c3c85a520958e3f48034ff70178198e37",
-  "notes": "Supplier daily report also shows new products added with that supplier.",
+  "sha256": "6cf15b07a35894ed1df28efcc31e56603d7179fcd735396628901f3558fdaa9f",
+  "notes": "POS right panel fits: bigger keys text, support box always visible.",
   "released": "2026-12-25"
 }
