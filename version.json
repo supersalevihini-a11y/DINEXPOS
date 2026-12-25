@@ -1,7 +1,7 @@
 {
-  "version": "254",
+  "version": "255",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "6cf15b07a35894ed1df28efcc31e56603d7179fcd735396628901f3558fdaa9f",
-  "notes": "POS right panel fits: bigger keys text, support box always visible.",
+  "sha256": "f2ac910da6ee52430f0f17f3de706ca2be2ba252b36d8a67995720c8943a5474",
+  "notes": "Festival wishes under the item box.",
   "released": "2026-12-25"
 }
