@@ -1,7 +1,7 @@
 {
-  "version": "256",
+  "version": "259",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "8f105635799d019ab31fa2a889cd17da8973653e604667052413d15d998845ab",
-  "notes": "Festival wish smaller, only on the day.",
+  "sha256": "e92c14f9a84837f19dcc803f0085a51cafd73f8ce5854d538d9923e38ead679b",
+  "notes": "Bills now print a short barcode with the bill number by default.",
   "released": "2026-12-25"
 }
