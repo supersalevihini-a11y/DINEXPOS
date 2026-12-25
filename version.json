@@ -1,7 +1,7 @@
 {
-  "version": "252",
+  "version": "253",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "1ed447667cad1b7c0112d6ef42e805a7915340f82a05eb7dc1474174e37e7060",
-  "notes": "Product window soft sage colour.",
-  "released": "2026-12-24"
+  "sha256": "1f3eb4e909bc766a89ef5695f140ce2c3c85a520958e3f48034ff70178198e37",
+  "notes": "Supplier daily report also shows new products added with that supplier.",
+  "released": "2026-12-25"
 }
