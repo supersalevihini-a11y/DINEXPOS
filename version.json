@@ -1,7 +1,7 @@
 {
-  "version": "266",
+  "version": "268",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "a9eaa71052c4d26ddbd3125f41acfef4aea38b980d442f499aad417b08fe02eb",
-  "notes": "Wanted items: no more scanned bar codes / SKU codes / shop name",
+  "sha256": "262eb6b6d92002b578d4c5ea999ce470740362da9e9466d8a99addf57c4069f5",
+  "notes": "Products > Item purchase history: date, supplier, qty for each purchase of an item",
   "released": "2026-12-26"
 }
