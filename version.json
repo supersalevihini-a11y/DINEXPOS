@@ -1,7 +1,7 @@
 {
-  "version": "259",
+  "version": "261",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "e92c14f9a84837f19dcc803f0085a51cafd73f8ce5854d538d9923e38ead679b",
-  "notes": "Bills now print a short barcode with the bill number by default.",
-  "released": "2026-12-25"
+  "sha256": "cd1a56f2541cb07a89b4f2861a05a2e4b1c197954dfbd377a14af984755b4668",
+  "notes": "Free offer per product (e.g. 11+1): bill shows the free piece, stock goes down for it too.",
+  "released": "2026-12-26"
 }
