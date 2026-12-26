@@ -1,7 +1,7 @@
 {
-  "version": "262",
+  "version": "265",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "b0da45347f31017bb37e1bfa2c194dc0df5b1c8f9e878abefe742e6bdfafaec5",
-  "notes": "Scan/type a bill number in POS: the bill opens on screen, then Print or Return items.",
+  "sha256": "abf77853b7f9b723a2d0b8b7dfd60ccee722af939c7d29e28ff229aeb2856de1",
+  "notes": "Shop computers sync (main + cashier computers); fix: settings no longer lost after second start",
   "released": "2026-12-26"
 }
