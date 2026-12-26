@@ -1,7 +1,7 @@
 {
-  "version": "265",
+  "version": "266",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "abf77853b7f9b723a2d0b8b7dfd60ccee722af939c7d29e28ff229aeb2856de1",
-  "notes": "Shop computers sync (main + cashier computers); fix: settings no longer lost after second start",
+  "sha256": "a9eaa71052c4d26ddbd3125f41acfef4aea38b980d442f499aad417b08fe02eb",
+  "notes": "Wanted items: no more scanned bar codes / SKU codes / shop name",
   "released": "2026-12-26"
 }
