@@ -1,7 +1,7 @@
 {
-  "version": "261",
+  "version": "262",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "cd1a56f2541cb07a89b4f2861a05a2e4b1c197954dfbd377a14af984755b4668",
-  "notes": "Free offer per product (e.g. 11+1): bill shows the free piece, stock goes down for it too.",
+  "sha256": "b0da45347f31017bb37e1bfa2c194dc0df5b1c8f9e878abefe742e6bdfafaec5",
+  "notes": "Scan/type a bill number in POS: the bill opens on screen, then Print or Return items.",
   "released": "2026-12-26"
 }
