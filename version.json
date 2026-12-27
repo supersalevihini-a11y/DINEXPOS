@@ -1,7 +1,7 @@
 {
-  "version": "268",
+  "version": "270",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "262eb6b6d92002b578d4c5ea999ce470740362da9e9466d8a99addf57c4069f5",
-  "notes": "Products > Item purchase history: date, supplier, qty for each purchase of an item",
-  "released": "2026-12-26"
+  "sha256": "9bc8fa4255ff6dacc50e5e65c387b10d82d42260f4cc331c06a78e2f6aaacd39",
+  "notes": "Day close at night closes the calendar day; misplaced night close moved back",
+  "released": "2026-12-27"
 }
