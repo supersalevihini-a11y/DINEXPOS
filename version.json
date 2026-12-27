@@ -1,7 +1,7 @@
 {
-  "version": "278",
+  "version": "279",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "56993d6824cd09bdd0e41a5e3bfe58a3c509475426308cedfbf77effff83771a",
-  "notes": "Item/total box no longer covers the support+clock box",
+  "sha256": "626450d797bc4cb2a146abe0ce2b39bfe4fae7aaae86c40c3566a716be2073a5",
+  "notes": "Key Board Function: refit text after a sale/redraw (no more switching to big text)",
   "released": "2026-12-27"
 }
