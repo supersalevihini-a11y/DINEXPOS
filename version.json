@@ -1,7 +1,7 @@
 {
-  "version": "271",
+  "version": "272",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "0542f051886be088c16a1cab1e170da0e3f332f615862878cc6c3292130bade7",
-  "notes": "Early Day close (before 5pm) no longer pushes the day's later bills to the next day",
+  "sha256": "a4b380ac0ae6130508b432c5deadc8754847c7f3e74e98be6ffae24cf4381c12",
+  "notes": "Carton selling: product Carton pcs@price, scan carton barcode or c*code in POS",
   "released": "2026-12-27"
 }
