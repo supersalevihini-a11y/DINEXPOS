@@ -1,7 +1,7 @@
 {
-  "version": "273",
+  "version": "275",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "47a97fe0d274a8d4a5d00cfcc2ffb81b342287a96cdc9bcc6f611caf2f12c42a",
-  "notes": "Data file saves automatically on this PC (no more 'Reconnect' yellow bar); safe restore if browser data is cleared; daily safety copies",
+  "sha256": "fad5159a885c613521679165aece070908a1f73eb89a0f7d92872f0b1069cdd2",
+  "notes": "Faster bill saving: history saved a moment later in background (one safe transaction, flushed before close); server data-file save every 30s and on minimise",
   "released": "2026-12-27"
 }
