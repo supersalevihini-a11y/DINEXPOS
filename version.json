@@ -1,7 +1,7 @@
 {
-  "version": "270",
+  "version": "271",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "9bc8fa4255ff6dacc50e5e65c387b10d82d42260f4cc331c06a78e2f6aaacd39",
-  "notes": "Day close at night closes the calendar day; misplaced night close moved back",
+  "sha256": "0542f051886be088c16a1cab1e170da0e3f332f615862878cc6c3292130bade7",
+  "notes": "Early Day close (before 5pm) no longer pushes the day's later bills to the next day",
   "released": "2026-12-27"
 }
