@@ -1,7 +1,7 @@
 {
-  "version": "279",
+  "version": "280",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "626450d797bc4cb2a146abe0ce2b39bfe4fae7aaae86c40c3566a716be2073a5",
-  "notes": "Key Board Function: refit text after a sale/redraw (no more switching to big text)",
+  "sha256": "447daedef90786773e731854d9b172b4c611422553268abf3341c6dcb838ac32",
+  "notes": "Key Board Function: no time/date, bigger text, support box at the bottom (new fit check)",
   "released": "2026-12-27"
 }
