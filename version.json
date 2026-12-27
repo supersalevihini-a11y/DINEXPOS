@@ -1,7 +1,7 @@
 {
-  "version": "272",
+  "version": "273",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "a4b380ac0ae6130508b432c5deadc8754847c7f3e74e98be6ffae24cf4381c12",
-  "notes": "Carton selling: product Carton pcs@price, scan carton barcode or c*code in POS",
+  "sha256": "47a97fe0d274a8d4a5d00cfcc2ffb81b342287a96cdc9bcc6f611caf2f12c42a",
+  "notes": "Data file saves automatically on this PC (no more 'Reconnect' yellow bar); safe restore if browser data is cleared; daily safety copies",
   "released": "2026-12-27"
 }
