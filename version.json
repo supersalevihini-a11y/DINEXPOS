@@ -1,7 +1,7 @@
 {
-  "version": "283",
+  "version": "284",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "63328dee587ff86c90e178bce40179b72379258c0e17f476a698bb5c9781681f",
-  "notes": "Bill header: PRODUCT on top line, CODE PRICE QTY AMOUNT under it",
+  "sha256": "b07d3989469f7795fe7da1f6b490461ce869d0e7cc5744c89d5e29a5b5d26d4d",
+  "notes": "Bill header: removed CODE label",
   "released": "2026-12-28"
 }
