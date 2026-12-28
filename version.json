@@ -1,7 +1,7 @@
 {
-  "version": "285",
+  "version": "286",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "7878f7b3ae5d6f1b492397fef26f5253e0a26ef776abce9fae3da2b3b1ac9462",
-  "notes": "80mm bill uses compact 58mm look",
+  "sha256": "44ccae97e8b48904b4e8443bf55e56d705b8dc0ce6533e378777b7158b5c95f5",
+  "notes": "Every item gets a SKU so bill always shows a code",
   "released": "2026-12-28"
 }
