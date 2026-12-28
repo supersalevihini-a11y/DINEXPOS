@@ -1,7 +1,7 @@
 {
-  "version": "281",
+  "version": "282",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "41396c6f853381b96193a789551a9da77ce073bfd0fe3ee14e03fe326852c9fe",
-  "notes": "Faster with many bills: each bill is its own database record (migration keeps a 14-day safety copy); reports only look at newest bills",
+  "sha256": "74634a0e4e58b8eb2dee08c4146dc1aec8d07d930198bf9e163a65481ed6e14e",
+  "notes": "Settings: printable width of the bill (72 for XP-80C) so the right edge is not cut",
   "released": "2026-12-28"
 }
