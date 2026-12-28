@@ -1,7 +1,7 @@
 {
-  "version": "282",
+  "version": "283",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "74634a0e4e58b8eb2dee08c4146dc1aec8d07d930198bf9e163a65481ed6e14e",
-  "notes": "Settings: printable width of the bill (72 for XP-80C) so the right edge is not cut",
+  "sha256": "63328dee587ff86c90e178bce40179b72379258c0e17f476a698bb5c9781681f",
+  "notes": "Bill header: PRODUCT on top line, CODE PRICE QTY AMOUNT under it",
   "released": "2026-12-28"
 }
