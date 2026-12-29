@@ -1,7 +1,7 @@
 {
-  "version": "286",
+  "version": "288",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "44ccae97e8b48904b4e8443bf55e56d705b8dc0ce6533e378777b7158b5c95f5",
-  "notes": "Every item gets a SKU so bill always shows a code",
-  "released": "2026-12-28"
+  "sha256": "c735b165877cc549ad21b3d5c12a0d8a3aaafac0374d23d161fa984648751a70",
+  "notes": "Accountant export (journal CSV etc)",
+  "released": "2026-12-29"
 }
