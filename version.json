@@ -1,7 +1,7 @@
 {
-  "version": "288",
+  "version": "292",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "c735b165877cc549ad21b3d5c12a0d8a3aaafac0374d23d161fa984648751a70",
-  "notes": "Accountant export (journal CSV etc)",
+  "sha256": "d67275df952d8a082e8554ee3dcf4bd37c497cf7c9f17d77befa3bce0581cd59",
+  "notes": "Bill footer SYSTEM BY DINEX + phone",
   "released": "2026-12-29"
 }
