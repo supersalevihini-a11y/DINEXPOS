@@ -1,7 +1,7 @@
 {
-  "version": "298",
+  "version": "299",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "b3cdc77e5fdbbaf35d47a75e22c14e47dc4a1dd8a776b4d8fba492435585b183",
-  "notes": "GRN: spread free items over rows",
+  "sha256": "14af16afc456e8645d249b1dcda3b95eb28d694f260c0146b6b841c0c6acc7a6",
+  "notes": "Settings: removed Next invoice number box",
   "released": "2026-12-30"
 }
