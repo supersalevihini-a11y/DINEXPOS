@@ -1,7 +1,7 @@
 {
-  "version": "296",
+  "version": "297",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "51f156172b26054a6a2d6b8781151c0b690962cf8e27658a0875fe5fec5b2ea2",
-  "notes": "80mm bill: discount line stays inside right edge",
+  "sha256": "c095786d037d4f8c3facf55be20003f6e7d4c0b93f219120a0ed1dd6e1400b1f",
+  "notes": "80mm bill: full SKU/barcode",
   "released": "2026-12-30"
 }
