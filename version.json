@@ -1,7 +1,7 @@
 {
-  "version": "297",
+  "version": "298",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "c095786d037d4f8c3facf55be20003f6e7d4c0b93f219120a0ed1dd6e1400b1f",
-  "notes": "80mm bill: full SKU/barcode",
+  "sha256": "b3cdc77e5fdbbaf35d47a75e22c14e47dc4a1dd8a776b4d8fba492435585b183",
+  "notes": "GRN: spread free items over rows",
   "released": "2026-12-30"
 }
