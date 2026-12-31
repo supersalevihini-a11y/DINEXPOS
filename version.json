@@ -1,7 +1,7 @@
 {
-  "version": "299",
+  "version": "302",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "14af16afc456e8645d249b1dcda3b95eb28d694f260c0146b6b841c0c6acc7a6",
-  "notes": "Settings: removed Next invoice number box",
-  "released": "2026-12-30"
+  "sha256": "9a46f912d9903195f9f2d94181cf8b16c71f3c1af6283d0f2de64887464ac81e",
+  "notes": "New Year banner under scan bar",
+  "released": "2026-12-31"
 }
