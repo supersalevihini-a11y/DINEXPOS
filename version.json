@@ -1,7 +1,7 @@
 {
-  "version": "309",
+  "version": "310",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "13742adbc0d9cfab9be59b1837c1d7ba42e2de3d941f069ed7d28d48a4acb34f",
-  "notes": "Loyalty QR cards for printing shop",
+  "sha256": "4fa3d23a9449d79d834937ac87e5c1ea2f444f9cfaf2ed7da44dcb4be158448b",
+  "notes": "Loyalty cards printed as pictures",
   "released": "2027-01-01"
 }
