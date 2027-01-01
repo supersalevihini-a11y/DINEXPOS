@@ -1,7 +1,7 @@
 {
-  "version": "303",
+  "version": "309",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "6a215e5c34f757be2e37c72b777c23645c5adb9245317d166ede2bc8f76c01e8",
-  "notes": "New Year banner works in Fast mode",
-  "released": "2026-12-31"
+  "sha256": "13742adbc0d9cfab9be59b1837c1d7ba42e2de3d941f069ed7d28d48a4acb34f",
+  "notes": "Loyalty QR cards for printing shop",
+  "released": "2027-01-01"
 }
