@@ -1,7 +1,7 @@
 {
-  "version": "311",
+  "version": "312",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "313be2b067f1103d6aa388a545942bc3e42dfafc1c69127fbacd65cf2b3932e9",
-  "notes": "WhatsApp posts: make festival wish and price drop pictures, copy message, save customer contacts for a broadcast list.",
+  "sha256": "064b511f221c8dbf7089dc3729acf477eecd04e4165267b4bbe19574d92d4bfd",
+  "notes": "Branch Transfer: tick many Sent transfers of one branch and merge them into ONE invoice. Stock is not changed again.",
   "released": "2027-01-02"
 }
