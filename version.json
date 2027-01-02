@@ -1,7 +1,7 @@
 {
-  "version": "310",
+  "version": "311",
   "zip": "https://supersalevihini-a11y.github.io/DINEXPOS/POS-App.zip",
-  "sha256": "4fa3d23a9449d79d834937ac87e5c1ea2f444f9cfaf2ed7da44dcb4be158448b",
-  "notes": "Loyalty cards printed as pictures",
-  "released": "2027-01-01"
+  "sha256": "313be2b067f1103d6aa388a545942bc3e42dfafc1c69127fbacd65cf2b3932e9",
+  "notes": "WhatsApp posts: make festival wish and price drop pictures, copy message, save customer contacts for a broadcast list.",
+  "released": "2027-01-02"
 }
